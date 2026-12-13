@@ -1,0 +1,339 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #eef1f6;
+    color: #334155;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+    padding: 18px;
+    gap: 20px;
+}
+
+/* SIDEBAR KIRI */
+.sidebar {
+    width: 245px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.brand-box {
+    background-color: #ffffff;
+    padding: 16px 18px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #1e293b;
+}
+
+.brand-pill {
+    background-color: #1d5b8c;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 15px;
+}
+
+.nav-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    padding: 20px 14px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.nav-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #7c8798;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+    background-color: #f8fafc;
+    color: #334155;
+}
+
+.nav-link.active {
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+.nav-icon {
+    width: 20px;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1;
+}
+
+.logout-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #7c8798;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.logout-link:hover {
+    background-color: #fef2f2;
+    color: #dc2626;
+}
+
+/* KONTEN UTAMA KANAN */
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    background-color: #ffffff;
+    padding: 16px 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 18px;
+    color: #1e293b;
+}
+
+.user-info {
+    font-size: 14px;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.role-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.role-admin {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.role-guru {
+    background-color: #cfe2f3;
+    color: #084298;
+}
+
+.role-siswa {
+    background-color: #fff3cd;
+    color: #664d03;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #1e293b;
+    font-size: 18px;
+    border-bottom: 2px solid #f0f2f5;
+    padding-bottom: 10px;
+}
+
+.box-role {
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.box-role h3 {
+    margin-top: 0;
+}
+
+.box-role p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.admin-box {
+    background-color: #f8f9fa;
+    border-left: 5px solid #198754;
+}
+
+.guru-box {
+    background-color: #f0f7ff;
+    border-left: 5px solid #0d6efd;
+}
+
+.siswa-box {
+    background-color: #fffdf0;
+    border-left: 5px solid #ffc107;
+}
+
+/* TABLE STYLING */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #e2e8f0;
+}
+
+th, td {
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #f8fafc;
+    color: #334155;
+}
+
+.empty-row {
+    text-align: center;
+    color: #777;
+}
+
+/* FORM STYLING */
+.form-inline {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    align-items: flex-end;
+}
+
+.form-edit {
+    background: #fffbeb;
+    border-color: #fde047;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #475569;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+.btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+    height: 38px;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btn-success {
+    background-color: #198754;
+    color: white;
+}
+
+.btn-cancel {
+    background-color: #cbd5e1;
+    color: #334155;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 38px;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #000;
+    text-decoration: none;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+    }
+}
